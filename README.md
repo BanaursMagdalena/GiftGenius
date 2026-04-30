@@ -1,7 +1,7 @@
 # Documentație Proiect Cloud Computing: GiftGenius
 
 **Link-uri aplicație:**
-* **Link video prezentare (YouTube Nelistat):** [Adaugă link-ul aici]
+* **Link video prezentare (YouTube Nelistat):** https://youtu.be/Rc6RTXucOd0
 * **Link publicare aplicație (Hosting):** https://gift-genius-one.vercel.app
 
 ---
@@ -82,9 +82,10 @@ HTTP 200 OK
 * **Autentificare și autorizare:** Aplicația client se conectează și obține autorizarea de a folosi serviciile proiectului Firebase folosind un obiect de configurare ce conține chei specifice, precum `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_PROJECT_ID` și `VITE_FIREBASE_APP_ID`.
 
 ## 5. Capturi ecran aplicație
-
-![Ecran Autentificare](link_poza_1)
-![Formular si Rezultate](link_poza_2)
+<img width="1125" height="602" alt="image" src="https://github.com/user-attachments/assets/73845ea7-4dbc-41c9-9b68-13cf9d1d423a" />
+<img width="1103" height="851" alt="image" src="https://github.com/user-attachments/assets/4a2ad517-8f44-4d17-8906-f366acb4302f" />
+<img width="1008" height="872" alt="image" src="https://github.com/user-attachments/assets/44a0b315-63ba-40d7-8ed8-5265283c340c" />
+<img width="1534" height="614" alt="image" src="https://github.com/user-attachments/assets/d94f6ba3-544f-4448-b4ee-bd80bc3b2ff2" />
 
 ## 6. Referințe
 * React Documentation: https://react.dev/
