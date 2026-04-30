@@ -86,6 +86,7 @@ HTTP 200 OK
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/4a2ad517-8f44-4d17-8906-f366acb4302f" />
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/44a0b315-63ba-40d7-8ed8-5265283c340c" />
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/d94f6ba3-544f-4448-b4ee-bd80bc3b2ff2" />
+
 ## 6. Referințe
 * React Documentation: https://react.dev/
 * Vite: https://vitejs.dev/
